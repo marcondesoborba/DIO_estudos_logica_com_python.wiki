@@ -253,7 +253,3 @@ Este wiki foi criado com base no repositório que compartilha estudos sobre lóg
 - Criar sua própria biblioteca:
   - Organize os módulos em uma pasta
   - Crie o `setup.py` com as informações do pacote
-
----
-
-Se quiser, posso criar as páginas wiki separadas para cada tópico e sugerir uma estrutura de navegação. Quer que eu faça isso? 😄
